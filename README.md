@@ -65,3 +65,7 @@ python main.py
   Place a <code>raw_churn.csv</code> file (with columns like <code>CreditScore</code>, <code>Geography</code>, <code>Gender</code>, 
   <code>Age</code>, <code>Balance</code>, etc.) in the project folder before first run, or add customers manually through the menu.
 </p>
+
+## Author
+**Muneeb Bin Anjum**
+- Github: [MuneebbinAnjum](https:/github.com/MuneebbinAnjum)
